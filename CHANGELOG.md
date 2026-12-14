@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.2](https://github.com/maou-shonen/hono-simple-DI/compare/v0.2.1...v0.2.2) (2026-12-14)
+
+
+### Bug Fixes
+
+* **deps:** patch CVE-2026-140097 via vitest 3 and vite 6.4.6 override ([#71](https://github.com/maou-shonen/hono-simple-DI/issues/71)) ([2a327db](https://github.com/maou-shonen/hono-simple-DI/commit/2a327dbdc724b6a319a1578e71895b9971cd4e36))
+
 ## [0.2.1](https://github.com/maou-shonen/hono-simple-DI/compare/v0.2.0...v0.2.1) (2024-10-26)
 
 
